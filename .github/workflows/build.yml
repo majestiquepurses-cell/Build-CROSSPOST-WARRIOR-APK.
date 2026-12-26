@@ -1,0 +1,1 @@
+unzip -o CrosspostWarrior-GitHub-APK-Build.zip -d . && chmod +x gradlew && git add . && git commit -m "Prepare Crosspost Warrior APK" && git push
